@@ -20,6 +20,19 @@ export const stats = [
 
 export const experience = [
   {
+    title: "Software Development & Cloud Automation Specialist",
+    org: "United Nations (OHCHR), Geneva, Switzerland · Contract, on-site",
+    when: "Jun 2026 to present",
+    points: [
+      "Build and maintain Python and FastAPI services that connect enterprise platforms for secure, real-time data exchange.",
+      "Automate recruitment and operational workflows in Jira Service Management, cutting manual processing by 90%.",
+      "Automate cloud provisioning and deployments with Terraform on AWS and Azure.",
+      "Manage identity and access with Microsoft Entra ID, applying IAM and information security practices.",
+      "Support the distributed Seatable platform with UNICC: scalability, load balancing and secure access.",
+      "Gather requirements from HR, Operations and ICT teams, and write technical documentation to support adoption.",
+    ],
+  },
+  {
     title: "Information Management & Digital Transformation Intern",
     org: "OHCHR, Geneva, Switzerland",
     when: "March to April 2026",
