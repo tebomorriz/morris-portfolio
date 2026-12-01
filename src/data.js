@@ -8,15 +8,21 @@ export const profile = {
 
 export const stats = [
   { value: "90%", label: "less manual processing in recruitment workflows" },
-  { value: "3,000+", label: "OHCHR users and agents served by API integrations" },
-  { value: "2", label: "working languages: English (fluent), French (working knowledge)" },
+  {
+    value: "3,000+",
+    label: "OHCHR users and agents served by API integrations",
+  },
+  {
+    value: "2",
+    label: "working languages: English (fluent), French (working knowledge)",
+  },
 ];
 
 export const experience = [
   {
     title: "Information Management & Digital Transformation Intern",
     org: "OHCHR, Geneva, Switzerland",
-    when: "2025 to present",
+    when: "March to April 2026",
     points: [
       "Design and implement workflow automation in Jira Service Management for recruitment and operational processes.",
       "Built FastAPI middleware and enterprise API integrations for secure, real-time data exchange between platforms.",
@@ -48,7 +54,9 @@ export const experience = [
     title: "Networking Engineer / IT Technician (Internship)",
     org: "Camara & Kenya Revenue Authority",
     when: "2017",
-    points: ["Installed and maintained network infrastructure and provided IT support."],
+    points: [
+      "Installed and maintained network infrastructure and provided IT support.",
+    ],
   },
 ];
 
@@ -77,13 +85,57 @@ export const projects = [
 ];
 
 export const skills = [
-  { group: "Build and automate", items: ["Jira Service Management", "FastAPI / Python", "REST APIs", "Workflow automation", "System integration"] },
-  { group: "Cloud and identity", items: ["Microsoft Azure", "Microsoft Entra ID", "Identity and Access Management", "ICT infrastructure", "Networking"] },
-  { group: "Service and security", items: ["ITSM", "Cybersecurity", "Information security", "Risk management", "Data protection"] },
-  { group: "Working with people", items: ["Stakeholder management", "Requirements analysis", "Project coordination", "Technical documentation", "User adoption"] },
+  {
+    group: "Build and automate",
+    items: [
+      "Jira Service Management",
+      "FastAPI / Python",
+      "REST APIs",
+      "Workflow automation",
+      "System integration",
+    ],
+  },
+  {
+    group: "Cloud and identity",
+    items: [
+      "Microsoft Azure",
+      "Microsoft Entra ID",
+      "Identity and Access Management",
+      "ICT infrastructure",
+      "Networking",
+    ],
+  },
+  {
+    group: "Service and security",
+    items: [
+      "ITSM",
+      "Cybersecurity",
+      "Information security",
+      "Risk management",
+      "Data protection",
+    ],
+  },
+  {
+    group: "Working with people",
+    items: [
+      "Stakeholder management",
+      "Requirements analysis",
+      "Project coordination",
+      "Technical documentation",
+      "User adoption",
+    ],
+  },
 ];
 
 export const education = [
-  { title: "Diploma in Technical Trainer Education (Computer Studies)", where: "Kenya School of TVET", when: "Expected 2025" },
-  { title: "BSc Computer Security and Forensics", where: "Jaramogi Oginga Odinga University of Science and Technology", when: "2014 to 2017" },
+  {
+    title: "Diploma in Technical Trainer Education (Computer Studies)",
+    where: "Kenya School of TVET",
+    when: "Expected 2025",
+  },
+  {
+    title: "BSc Computer Security and Forensics",
+    where: "Jaramogi Oginga Odinga University of Science and Technology",
+    when: "2014 to 2017",
+  },
 ];
