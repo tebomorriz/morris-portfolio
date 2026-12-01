@@ -144,7 +144,7 @@ export const education = [
   {
     title: "Diploma in Technical Trainer Education (Computer Studies)",
     where: "Kenya School of TVET",
-    when: "Expected 2025",
+    when: "Expected 2027",
   },
   {
     title: "BSc Computer Security and Forensics",
